@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ApplyTrack</string>
+    <string name="title_activity_main">ApplyTrack</string>
+    <string name="package_name">com.applytrack.app</string>
+    <string name="custom_url_scheme">com.applytrack.app</string>
+</resources>

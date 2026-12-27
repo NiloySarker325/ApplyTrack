@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+coverage/
+*.xlsx
+*.xls
+
+# Environment & secrets
+.env*
+!.env.example
+google-services.json
+client_secret*.json
+credentials.json
+
+# Signing keys & certificates
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+
+# Android / Gradle local artifacts
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+android/.idea/
+
+# IDE & AI Studio artifacts
+.idea/
+.aistudio/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log

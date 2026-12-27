@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw72nEkRzlCuTUv5Du1lbdklcr4cj15wwDC1TUQDiVeMlfe2mr6aasMUFX7bNX7vLIoa/pnhJfG4VN3GjdRf7iAvCvdA+C3CK7iGoXtLZfWookf4YWhncHFTIyOjolU8JtA4vg0KgmH/NpvdPuMYgCMIm1KeXR4Z1gA/usgAt0141GPvJ6fL+KrjA0fEG71udyfVK39+VoVLDW6OBorxsK4AefmRBRfXo474A7PWtqY0pUgVfx7xmTRzetr0bEI0An/QkOBIegckqbJxTIALdwfFmflg8o9aF7WFAqfuccCAjcSThw6FH/ACkQdC4NPzm4G5AShyuEJvHv+LouxOODQIDAQAB",
+  "name": "ApplyTrack — Job & Internship Tracker",
+  "version": "1.0.0",
+  "description": "Track job applications with AI page capture and Gmail status syncing.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab",
+    "scripting",
+    "identity"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Open ApplyTrack"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "oauth2": {
+    "client_id": "791370886075-u2uer5q4temabne125halvsks5qlnkhj.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly"
+    ]
+  }
+}
